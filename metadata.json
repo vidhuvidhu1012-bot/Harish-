@@ -1,0 +1,6 @@
+{
+  "name": "WiFi Connect Controller",
+  "description": "Futuristic wireless remote controller and receiver over local Wi-Fi and personal hotspot with encrypted QR pairing, mDNS discovery, and real-time WebSocket control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
